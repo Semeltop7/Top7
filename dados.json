@@ -1,66 +1,6 @@
 {
- "atualizado": "2026-12-19T04:30+00:00",
+ "atualizado": "2026-12-20T04:30+00:00",
  "jogos": [
-  {
-   "liga": "Bundesliga",
-   "data": "2026-12-19",
-   "h": "Augsburg",
-   "a": "Paderborn",
-   "hs": 2.0,
-   "hc": 1.2,
-   "as": 0.33,
-   "ac": 1.67,
-   "co": 10.0,
-   "ca": 3.44
-  },
-  {
-   "liga": "Bundesliga",
-   "data": "2026-12-19",
-   "h": "Elversberg",
-   "a": "Hamburg",
-   "hs": 2.83,
-   "hc": 1.83,
-   "as": 1.0,
-   "ac": 2.3,
-   "co": 10.69,
-   "ca": 4.62
-  },
-  {
-   "liga": "Bundesliga",
-   "data": "2026-12-19",
-   "h": "Leverkusen",
-   "a": "Ein Frankfurt",
-   "hs": 2.9,
-   "hc": 1.3,
-   "as": 1.7,
-   "ac": 2.2,
-   "co": 11.95,
-   "ca": 3.75
-  },
-  {
-   "liga": "Bundesliga",
-   "data": "2026-12-19",
-   "h": "Mainz",
-   "a": "FC Koln",
-   "hs": 1.4,
-   "hc": 2.5,
-   "as": 1.0,
-   "ac": 2.1,
-   "co": 10.2,
-   "ca": 3.75
-  },
-  {
-   "liga": "Bundesliga",
-   "data": "2026-12-19",
-   "h": "RB Leipzig",
-   "a": "Dortmund",
-   "hs": 3.5,
-   "hc": 0.7,
-   "as": 1.3,
-   "ac": 0.7,
-   "co": 9.3,
-   "ca": 3.6
-  },
   {
    "liga": "Bundesliga",
    "data": "2026-12-20",
@@ -96,66 +36,6 @@
    "ac": 2.5,
    "co": 10.0,
    "ca": 3.69
-  },
-  {
-   "liga": "Premier League",
-   "data": "2026-12-19",
-   "h": "Brentford",
-   "a": "Newcastle",
-   "hs": 2.1,
-   "hc": 0.7,
-   "as": 1.2,
-   "ac": 1.3,
-   "co": 9.55,
-   "ca": 3.95
-  },
-  {
-   "liga": "Premier League",
-   "data": "2026-12-19",
-   "h": "Bournemouth",
-   "a": "Coventry",
-   "hs": 1.3,
-   "hc": 0.7,
-   "as": 0.57,
-   "ac": 2.29,
-   "co": 9.18,
-   "ca": 3.53
-  },
-  {
-   "liga": "Premier League",
-   "data": "2026-12-19",
-   "h": "Leeds",
-   "a": "Fulham",
-   "hs": 1.9,
-   "hc": 0.5,
-   "as": 0.8,
-   "ac": 1.2,
-   "co": 9.7,
-   "ca": 3.2
-  },
-  {
-   "liga": "Premier League",
-   "data": "2026-12-19",
-   "h": "Man City",
-   "a": "Hull",
-   "hs": 2.1,
-   "hc": 1.3,
-   "as": 1.29,
-   "ac": 1.14,
-   "co": 11.47,
-   "ca": 3.53
-  },
-  {
-   "liga": "Premier League",
-   "data": "2026-12-19",
-   "h": "Liverpool",
-   "a": "Tottenham",
-   "hs": 1.2,
-   "hc": 0.9,
-   "as": 0.9,
-   "ac": 1.0,
-   "co": 10.8,
-   "ca": 5.0
   },
   {
    "liga": "Premier League",
@@ -219,42 +99,6 @@
   },
   {
    "liga": "Serie A",
-   "data": "2026-12-19",
-   "h": "Sassuolo",
-   "a": "Parma",
-   "hs": 1.6,
-   "hc": 2.0,
-   "as": 0.6,
-   "ac": 1.6,
-   "co": 10.45,
-   "ca": 3.25
-  },
-  {
-   "liga": "Serie A",
-   "data": "2026-12-19",
-   "h": "Milan",
-   "a": "Como",
-   "hs": 2.2,
-   "hc": 1.3,
-   "as": 1.8,
-   "ac": 1.2,
-   "co": 8.8,
-   "ca": 3.35
-  },
-  {
-   "liga": "Serie A",
-   "data": "2026-12-19",
-   "h": "Roma",
-   "a": "Juventus",
-   "hs": 2.8,
-   "hc": 0.6,
-   "as": 1.1,
-   "ac": 1.3,
-   "co": 10.9,
-   "ca": 3.65
-  },
-  {
-   "liga": "Serie A",
    "data": "2026-12-20",
    "h": "Fiorentina",
    "a": "Bologna",
@@ -315,30 +159,6 @@
   },
   {
    "liga": "Liga Portugal",
-   "data": "2026-12-19",
-   "h": "Alverca",
-   "a": "Gil Vicente",
-   "hs": 1.6,
-   "hc": 1.2,
-   "as": 0.8,
-   "ac": 1.2,
-   "co": 9.35,
-   "ca": 4.65
-  },
-  {
-   "liga": "Liga Portugal",
-   "data": "2026-12-19",
-   "h": "Arouca",
-   "a": "Casa Pia",
-   "hs": 1.8,
-   "hc": 0.8,
-   "as": 1.0,
-   "ac": 1.2,
-   "co": 9.8,
-   "ca": 4.85
-  },
-  {
-   "liga": "Liga Portugal",
    "data": "2026-12-20",
    "h": "Nacional",
    "a": "Moreirense",
@@ -396,54 +216,6 @@
    "ac": 1.0,
    "co": 9.85,
    "ca": 4.65
-  },
-  {
-   "liga": "La Liga",
-   "data": "2026-12-19",
-   "h": "Sevilla",
-   "a": "Santander",
-   "hs": 1.6,
-   "hc": 1.1,
-   "as": 1.25,
-   "ac": 2.62,
-   "co": 9.72,
-   "ca": 5.28
-  },
-  {
-   "liga": "La Liga",
-   "data": "2026-12-19",
-   "h": "Valencia",
-   "a": "Espanol",
-   "hs": 0.8,
-   "hc": 1.7,
-   "as": 1.3,
-   "ac": 1.2,
-   "co": 9.9,
-   "ca": 5.8
-  },
-  {
-   "liga": "La Liga",
-   "data": "2026-12-19",
-   "h": "Osasuna",
-   "a": "Villarreal",
-   "hs": 1.0,
-   "hc": 0.8,
-   "as": 1.4,
-   "ac": 1.5,
-   "co": 10.2,
-   "ca": 5.45
-  },
-  {
-   "liga": "La Liga",
-   "data": "2026-12-19",
-   "h": "Barcelona",
-   "a": "Sociedad",
-   "hs": 3.6,
-   "hc": 1.2,
-   "as": 1.8,
-   "ac": 2.1,
-   "co": 11.7,
-   "ca": 4.85
   },
   {
    "liga": "La Liga",
