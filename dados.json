@@ -1,4 +1,173 @@
 {
- "atualizado": "2026-12-24T04:45+00:00",
- "jogos": []
+ "atualizado": "2026-12-25T04:46+00:00",
+ "jogos": [
+  {
+   "liga": "Premier League",
+   "data": "2026-12-26",
+   "h": "Aston Villa",
+   "a": "Leeds",
+   "hs": 1.6,
+   "hc": 1.5,
+   "as": 0.8,
+   "ac": 1.2,
+   "co": 9.75,
+   "ca": 4.65
+  },
+  {
+   "liga": "Premier League",
+   "data": "2026-12-26",
+   "h": "Everton",
+   "a": "Sunderland",
+   "hs": 1.6,
+   "hc": 1.6,
+   "as": 1.2,
+   "ac": 1.7,
+   "co": 9.2,
+   "ca": 3.85
+  },
+  {
+   "liga": "Premier League",
+   "data": "2026-12-26",
+   "h": "Fulham",
+   "a": "Brighton",
+   "hs": 1.1,
+   "hc": 1.3,
+   "as": 1.2,
+   "ac": 1.2,
+   "co": 9.85,
+   "ca": 3.9
+  },
+  {
+   "liga": "Premier League",
+   "data": "2026-12-26",
+   "h": "Ipswich",
+   "a": "Brentford",
+   "hs": 1.14,
+   "hc": 1.71,
+   "as": 1.4,
+   "ac": 1.4,
+   "co": 9.29,
+   "ca": 4.88
+  },
+  {
+   "liga": "Premier League",
+   "data": "2026-12-26",
+   "h": "Tottenham",
+   "a": "Bournemouth",
+   "hs": 1.3,
+   "hc": 0.9,
+   "as": 1.6,
+   "ac": 1.7,
+   "co": 10.15,
+   "ca": 4.3
+  },
+  {
+   "liga": "Premier League",
+   "data": "2026-12-26",
+   "h": "Hull",
+   "a": "Liverpool",
+   "hs": 1.5,
+   "hc": 0.75,
+   "as": 1.7,
+   "ac": 1.6,
+   "co": 9.67,
+   "ca": 4.72
+  },
+  {
+   "liga": "Premier League",
+   "data": "2026-12-26",
+   "h": "Newcastle",
+   "a": "Man City",
+   "hs": 1.6,
+   "hc": 1.3,
+   "as": 1.8,
+   "ac": 1.3,
+   "co": 10.6,
+   "ca": 5.35
+  },
+  {
+   "liga": "Premier League",
+   "data": "2026-12-27",
+   "h": "Coventry",
+   "a": "Chelsea",
+   "hs": 1.5,
+   "hc": 2.12,
+   "as": 1.3,
+   "ac": 2.0,
+   "co": 9.78,
+   "ca": 4.28
+  },
+  {
+   "liga": "Premier League",
+   "data": "2026-12-27",
+   "h": "Man United",
+   "a": "Nott'm Forest",
+   "hs": 2.1,
+   "hc": 2.1,
+   "as": 1.4,
+   "ac": 1.8,
+   "co": 9.6,
+   "ca": 4.3
+  },
+  {
+   "liga": "Premier League",
+   "data": "2026-12-27",
+   "h": "Crystal Palace",
+   "a": "Arsenal",
+   "hs": 1.4,
+   "hc": 2.1,
+   "as": 1.2,
+   "ac": 0.8,
+   "co": 9.35,
+   "ca": 4.3
+  },
+  {
+   "liga": "Liga Portugal",
+   "data": "2026-12-27",
+   "h": "Santa Clara",
+   "a": "Estrela",
+   "hs": 1.6,
+   "hc": 1.0,
+   "as": 1.6,
+   "ac": 2.0,
+   "co": 8.85,
+   "ca": 6.0
+  },
+  {
+   "liga": "Liga Portugal",
+   "data": "2026-12-28",
+   "h": "Maritimo",
+   "a": "Sp Braga",
+   "hs": 0.86,
+   "hc": 1.86,
+   "as": 1.2,
+   "ac": 1.4,
+   "co": 9.12,
+   "ca": 5.76
+  },
+  {
+   "liga": "Liga Portugal",
+   "data": "2026-12-28",
+   "h": "Gil Vicente",
+   "a": "Arouca",
+   "hs": 1.1,
+   "hc": 1.2,
+   "as": 1.1,
+   "ac": 1.2,
+   "co": 8.55,
+   "ca": 4.3
+  },
+  {
+   "liga": "Liga Portugal",
+   "data": "2026-12-28",
+   "h": "Porto",
+   "a": "Nacional",
+   "hs": 2.2,
+   "hc": 0.4,
+   "as": 0.9,
+   "ac": 1.4,
+   "co": 10.85,
+   "ca": 4.4
+  }
+ ]
 }
