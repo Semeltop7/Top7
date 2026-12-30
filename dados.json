@@ -1,4 +1,101 @@
 {
- "atualizado": "2026-12-29T05:43+00:00",
- "jogos": []
+ "atualizado": "2026-12-30T04:47+00:00",
+ "jogos": [
+  {
+   "liga": "Premier League",
+   "data": "2026-12-30",
+   "h": "Coventry",
+   "a": "Brentford",
+   "hs": 1.44,
+   "hc": 2.22,
+   "as": 1.3,
+   "ac": 1.2,
+   "co": 9.0,
+   "ca": 3.89
+  },
+  {
+   "liga": "Premier League",
+   "data": "2026-12-30",
+   "h": "Crystal Palace",
+   "a": "Bournemouth",
+   "hs": 1.5,
+   "hc": 2.2,
+   "as": 1.4,
+   "ac": 1.7,
+   "co": 9.75,
+   "ca": 4.25
+  },
+  {
+   "liga": "Premier League",
+   "data": "2026-12-30",
+   "h": "Fulham",
+   "a": "Arsenal",
+   "hs": 1.0,
+   "hc": 1.7,
+   "as": 1.2,
+   "ac": 0.9,
+   "co": 9.65,
+   "ca": 4.7
+  },
+  {
+   "liga": "Premier League",
+   "data": "2026-12-30",
+   "h": "Man United",
+   "a": "Sunderland",
+   "hs": 2.1,
+   "hc": 2.0,
+   "as": 1.3,
+   "ac": 1.6,
+   "co": 9.8,
+   "ca": 4.1
+  },
+  {
+   "liga": "Premier League",
+   "data": "2026-12-30",
+   "h": "Newcastle",
+   "a": "Nott'm Forest",
+   "hs": 1.4,
+   "hc": 1.4,
+   "as": 1.1,
+   "ac": 1.9,
+   "co": 9.15,
+   "ca": 5.0
+  },
+  {
+   "liga": "Premier League",
+   "data": "2026-12-30",
+   "h": "Aston Villa",
+   "a": "Liverpool",
+   "hs": 1.7,
+   "hc": 1.3,
+   "as": 1.6,
+   "ac": 1.6,
+   "co": 9.85,
+   "ca": 5.55
+  },
+  {
+   "liga": "Premier League",
+   "data": "2026-12-30",
+   "h": "Ipswich",
+   "a": "Chelsea",
+   "hs": 1.0,
+   "hc": 1.5,
+   "as": 1.6,
+   "ac": 1.8,
+   "co": 8.83,
+   "ca": 5.0
+  },
+  {
+   "liga": "Liga Portugal",
+   "data": "2026-12-30",
+   "h": "Estoril",
+   "a": "Alverca",
+   "hs": 0.7,
+   "hc": 1.5,
+   "as": 1.1,
+   "ac": 1.4,
+   "co": 10.85,
+   "ca": 3.95
+  }
+ ]
 }
